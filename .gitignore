@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+rag-env/
+
+# Local Data
+chroma_db/
+
+# IDE & OS specific
+.vscode/
+.idea/
+.DS_Store
